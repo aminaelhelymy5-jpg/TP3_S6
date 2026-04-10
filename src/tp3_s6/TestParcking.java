@@ -27,14 +27,11 @@ public class TestParcking {
             System.out.println("#####");
         }
     }
-    Vehicule x = new Moto(true ,"11C22", "Yamaha");
-
-        if (x instanceof voiture) {
-            voiture v1 = (voiture) x;
-            System.out.println("Downcasting réussi !");
-        } else {
-            System.out.println("Erreur : impossible de caster Moto en Voiture !");
-        }
-        
+   
+    
+    Vehicule x = new Moto(true,"11C22", "Yamaha");
+    Vehicule v1 = (Moto) x;
+    System.out.println("Downcasting reussi !");
+         
 }
 }
